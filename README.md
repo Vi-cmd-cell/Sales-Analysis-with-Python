@@ -1,18 +1,20 @@
-# Análise de Vendas com Python
+#  Análise de Vendas com Python - Sales Analysis with Python
 
-Projeto de análise de dados utilizando Python e Pandas.
+## Descrição
+Projeto de análise de dados com foco em geração de insights de vendas.
+
+##  Funcionalidades
+- Tratamento de dados
+- Cálculo de métricas (faturamento, ticket médio)
+- Ranking de produtos
+- Análise temporal
+- Geração de gráficos
+- Exportação de dados
 
 ## Tecnologias
 - Python
 - Pandas
 - Matplotlib
 
-##  O que foi feito
-- Limpeza e tratamento de dados
-- Análise de vendas
-- Geração de insights
-- Visualização com gráficos
-
-##  Insights
-- Identificação do produto mais vendido
-- Cálculo do faturamento total
+## Resultados
+O projeto permite identificar produtos mais vendidos, analisar desempenho ao longo do tempo e apoiar decisões baseadas em dados.
